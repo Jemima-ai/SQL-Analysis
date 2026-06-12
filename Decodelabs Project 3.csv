@@ -1,0 +1,25 @@
+﻿,                                             SQL ANALYSIS OUTPUTS,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+Total Revenue,,,,,,,,,,
+1264761.962,,,,,,,,,,
+,,,,,,,,,,
+Order By Status,,,,      Top 5 Products By Revenue,,,,,    Referral Source by Revenue,
+OrderStatus,order count,,,PRODUCT,Total Revenue,,,,ReferralSource,Revenue
+Cancelled,250,,,Chair,195620.1094,,,,Instagram,275285.4506
+Returned,247,,,Printer,195612.6098,,,,Email,261808.5511
+Pending,237,,,Laptop,192126.5608,,,,Google,250441.4802
+Shipped,235,,,Tablet,186568.9505,,,,Facebook,250410.8999
+Delivered,231,,,Monitor,175651.4104,,,,Referral,226815.5799
+,,,,,,,,,,
+,,,,,,,,,,
+,,,,,,,,,,
+     AVG Order Value By Product,,,,               Order by Payment Method,,,,,     Average product Quantity,
+PRODUCT,Avg Order Value,,,PaymentMethod,Orders,,,,Product,Avg_Qty
+Phone,972.579423,,,Online,258,,,,Chair,3
+Desk,985.0584167,,,Cash,246,,,,Laptop,3
+Tablet,1042.28464,,,Credit Card,234,,,,Desk,2
+Monitor,1077.616015,,,Debit Card,232,,,,Printer,2
+Printer,1080.732651,,,Gift Card,230,,,,Monitor,2
+Chair,1098.989379,,,,,,,,Phone,2
+Laptop,1110.558155,,,,,,,,Tablet,2
